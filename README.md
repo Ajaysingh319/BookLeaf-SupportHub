@@ -11,7 +11,7 @@ An author support and communication portal for BookLeaf Publishing. Authors sign
 
 | | |
 |---|---|
-| Live URL | https://book-leaf-support-ghna9d93y-techaj.vercel.app/ (the client; the API is reached through it at `/api`) |
+| Live URL | [https://book-leaf-support-ghna9d93y-techaj.vercel.app/](https://book-leaf-support-hub.vercel.app/) (the client; the API is reached through it at `/api`) |
 | API health | https://bookleaf-supporthub.onrender.com/api/v1/health |
 | Admin login | email = the `SEED_ADMIN_EMAIL` value used when seeding; password = `SEED_ADMIN_PASSWORD` |
 | Author logins | the 10 author emails in `backend/src/main/resources/seed/bookleaf_sample_data.json` (for example `priya.sharma@email.com`); password = `SEED_AUTHOR_PASSWORD` |
